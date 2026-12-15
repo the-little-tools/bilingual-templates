@@ -1,8 +1,8 @@
 ![Promo](docs/promo.png)
 
-# Bilingual Templates — Free Trials / 雙語範本 — 免費試用版
+# Bilingual Excel & Google Sheets Templates — Budget, Study & Expense Trackers (Free Trials) / 雙語 Excel 與 Google Sheets 範本 — 預算、學習與支出追蹤表（免費試用）
 
-Bilingual (English / 繁體中文) Excel and Google Sheets templates. Download the free trial files in the `trials/` folder, open them in Microsoft Excel or Google Sheets, make your own copy and start using them.
+Bilingual (English / 繁體中文) Excel and Google Sheets templates: bilingual budget tracker, habit tracker, study & exam planner, university & scholarship tracker and shared expense tracker. Download the free trial files in the `trials/` folder, open them in Microsoft Excel or Google Sheets, make your own copy and start using them.
 
 雙語（English / 繁體中文）Excel 與 Google Sheets 範本。下載 `trials/` 資料夾內的免費試用檔案，以 Microsoft Excel 或 Google Sheets 開啟，複製一份自己的副本即可開始使用。
 
