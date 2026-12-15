@@ -6,6 +6,8 @@ Bilingual (English / 繁體中文) Excel and Google Sheets templates: bilingual 
 
 雙語（English / 繁體中文）Excel 與 Google Sheets 範本。下載 `trials/` 資料夾內的免費試用檔案，以 Microsoft Excel 或 Google Sheets 開啟，複製一份自己的副本即可開始使用。
 
+Format: editable .xlsx spreadsheet, no macros — open in Microsoft Excel or Google Sheets. / 格式：可編輯 .xlsx 試算表，不含巨集，可用 Microsoft Excel 或 Google Sheets 開啟。
+
 ## Free Trials / 免費試用版
 
 - `trials/Budget_Habit_Tracker_Trial_EN-ZH.xlsx`
