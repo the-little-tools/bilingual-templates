@@ -1,0 +1,36 @@
+![Promo](docs/promo.png)
+
+# Bilingual Templates — Free Trials / 雙語範本 — 免費試用版
+
+Bilingual (English / 繁體中文) Excel and Google Sheets templates. Download the free trial files in the `trials/` folder, open them in Microsoft Excel or Google Sheets, make your own copy and start using them.
+
+雙語（English / 繁體中文）Excel 與 Google Sheets 範本。下載 `trials/` 資料夾內的免費試用檔案，以 Microsoft Excel 或 Google Sheets 開啟，複製一份自己的副本即可開始使用。
+
+## Free Trials / 免費試用版
+
+- `trials/Budget_Habit_Tracker_Trial_EN-ZH.xlsx`
+- `trials/University_Scholarship_Tracker_Trial_EN-ZH.xlsx`
+- `trials/Shared_Expense_Tracker_Trial_EN-ZH.xlsx`
+- `trials/Study_Exam_Planner_Trial_EN-ZH.xlsx`
+
+## Full Versions & Support / 完整版與支持
+
+Get the full versions and support us via Payhip https://payhip.com/Thetoolforyoutouse or Ko-fi https://ko-fi.com/effectivetools/shop
+
+完整版可透過 Payhip https://payhip.com/Thetoolforyoutouse 或 Ko-fi https://ko-fi.com/effectivetools/shop 購買，歡迎支持我們。
+
+Questions: kings-museing@muse.ai
+
+如有問題，請聯絡：kings-museing@muse.ai
+
+## AI Disclosure / AI 披露
+
+These templates were created with AI assistance. Please review all formulas and figures before relying on them.
+
+本範本在 AI 協助下製作。使用前請核對所有公式與數字。
+
+## Licence / 授權
+
+Personal use only. Please do not redistribute, resell or share these templates.
+
+僅供個人使用，請勿轉發、轉售或分享本範本。
