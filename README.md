@@ -1,4 +1,4 @@
-![Promo](docs/promo.png)
+![Bilingual Excel and Google Sheets budget, study and expense tracker templates](docs/promo.png)
 
 # Bilingual Excel & Google Sheets Templates — Budget, Study & Expense Trackers (Free Trials) / 雙語 Excel 與 Google Sheets 範本 — 預算、學習與支出追蹤表（免費試用）
 
@@ -34,3 +34,13 @@ These templates were created with AI assistance. Please review all formulas and 
 Personal use only. Please do not redistribute, resell or share these templates.
 
 僅供個人使用，請勿轉發、轉售或分享本範本。
+
+## More Bilingual Excel & Google Sheets Templates / 更多雙語範本
+
+- [Bilingual budget, habit, study & expense tracker templates (free trials)](https://github.com/the-little-tools/bilingual-templates) — 雙語預算、習慣、學習與支出追蹤表範本（免費試用）
+- [Bilingual study & exam planner template for students](https://github.com/the-little-tools/bilingual-study-exam-planner) — 雙語學習與考試計劃表範本
+- [Bilingual freelancer invoice & client tracker template](https://github.com/the-little-tools/freelancer-invoice-client-tracker) — 雙語自由工作者發票與客戶追蹤表範本
+- [Bilingual pet care & expense tracker template (free trial)](https://github.com/the-little-tools/pet-care-expense-tracker-trial) — 雙語寵物照護與支出追蹤表範本（免費試用）
+- [Bilingual home maintenance tracker template (free trial)](https://github.com/the-little-tools/home-maintenance-tracker-trial) — 雙語家居維修保養追蹤表範本（免費試用）
+
+Full versions: [Payhip shop — bilingual Excel & Google Sheets templates](https://payhip.com/Thetoolforyoutouse) · [Ko-fi shop — bilingual templates](https://ko-fi.com/effectivetools/shop)
