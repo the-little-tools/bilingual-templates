@@ -58,5 +58,11 @@ Personal use only. Please do not redistribute, resell or share these templates.
 - [Bilingual freelancer invoice & client tracker template](https://github.com/the-little-tools/freelancer-invoice-client-tracker) — 雙語自由工作者發票與客戶追蹤表範本
 - [Bilingual pet care & expense tracker template (free trial)](https://github.com/the-little-tools/pet-care-expense-tracker-trial) — 雙語寵物照護與支出追蹤表範本（免費試用）
 - [Bilingual home maintenance tracker template (free trial)](https://github.com/the-little-tools/home-maintenance-tracker-trial) — 雙語家居維修保養追蹤表範本（免費試用）
+- [Bilingual vocabulary review & spaced repetition tracker template (free trial)](https://github.com/the-little-tools/bilingual-vocabulary-review-tracker-trial) — 雙語生字複習與間隔複習追蹤表範本（免費試用）
+- [Bilingual workout progress log & PR tracker template (free trial)](https://github.com/the-little-tools/workout-progress-log-pr-tracker-trial) — 雙語健身訓練進度與個人紀錄追蹤表範本（免費試用）
+- [Bilingual small shop inventory & reorder tracker template (free trial)](https://github.com/the-little-tools/small-shop-inventory-reorder-tracker-trial) — 雙語小店庫存及補貨追蹤表範本（免費試用）
+- [Bilingual subscription & recurring bill tracker template (free trial)](https://github.com/the-little-tools/subscription-bill-tracker-trial) — 雙語訂閱與定期賬單追蹤表範本（免費試用）
+- [Bilingual home baker & handmade cost pricing calculator template (free trial)](https://github.com/the-little-tools/home-baker-handmade-cost-pricing-calculator-trial) — 雙語烘焙及手作成本定價計算表範本（免費試用）
+- [Bilingual reading list & library loans tracker template (free trial)](https://github.com/the-little-tools/bilingual-reading-list-tracker-trial) — 雙語閱讀清單、進度與借書到期追蹤表範本（免費試用）
 
 Full versions: [Payhip shop — bilingual Excel & Google Sheets templates](https://payhip.com/Thetoolforyoutouse) · [Ko-fi shop — bilingual templates](https://ko-fi.com/effectivetools/shop)
